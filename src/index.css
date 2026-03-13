@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --eco-bg: #f0fdf4;
+  --eco-surface: #ffffff;
+  --eco-primary: #16a34a;
+  --eco-muted: #166534;
+  --eco-text: #14532d;
+}
+
+body {
+  @apply font-sans text-eco-900 antialiased;
+  background: linear-gradient(160deg, var(--eco-bg) 0%, #e3e7dc 100%);
+  min-height: 100vh;
+}
+
+/* Scroll suave en el chat */
+.chat-messages {
+  scroll-behavior: smooth;
+}
